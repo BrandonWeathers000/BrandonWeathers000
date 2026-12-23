@@ -1,7 +1,7 @@
 <img src="ReadmeBannerHD.png" alt="Error title banner" margin-left="auto" margin-right="auto" width="100%">
 
 <h3 align="center">
-    💡 <!-- lightbulb --> Information
+    Information
 </h3>
 <table align="center" margin-left="auto" margin-right="auto">
     <tr>
@@ -55,7 +55,7 @@
 </table>
 
 <h3 align="center">
-    📖 <!-- open book --> Education 
+    Education 
 </h3>
 <table align="center" margin-left="auto" margin-right="auto">
     <tr>
@@ -111,7 +111,7 @@
 </table>
 
 <h3 align="center">
-    📫  <!-- mail box --> How to Reach Me
+    How to Reach Me
 </h3>
 <table align="center" margin-left="auto" margin-right="auto">
     <tr>
@@ -133,11 +133,11 @@
 </table>
 
 <h3 align="center">
-    📝  <!-- memo --><a href="./JulyResumeUpdate.pdf">Resume</a>
+    <a href="./Resume.pdf">Resume</a>
 </h3>
 
 <h3 align="center">
-    🌐 <!-- glob with meridians --> Some of my Other Profiles
+    <!-- glob with meridians --> Some of my Other Profiles
 </h3>
 <table align="center" margin-left="auto" margin-right="auto">
     <tr>
